@@ -65,6 +65,8 @@ The following is a list of papers, blogs, datasets and software in the field of 
 > *uses RL to adptively expands the neural network when a new task arrives*
 - Do not Forget to Attend to Uncertainty while Mitigating Catastrophic Forgetting [[paper]](https://openaccess.thecvf.com/content/WACV2021/papers/Kurmi_Do_Not_Forget_to_Attend_to_Uncertainty_While_Mitigating_Catastrophic_WACV_2021_paper.pdf) [[code]](https://github.com/DelTA-Lab-IITK/Incremental-learning-AU)
 > *uses prediction uncertainty information and attention to improve continual learning*
+- Survival is the Only Reward: Sustainable Self-Training Through Environment-Mediated Selection (2026) [[paper]](https://arxiv.org/abs/2601.12310) [[code]](https://github.com/EigenformAI/nsl-workbench)
+> *A pre-trained language model is fine-tuned over successive generations only on its own behaviours whose effects persisted in a live environment, with no reward model, human labels or LLM judge*
 
 
 
